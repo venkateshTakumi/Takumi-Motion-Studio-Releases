@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.0-beta.1",
-    "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.1/TakumiMotionStudio_Setup.exe",
-    "notes":  "First V2 test version for the office. Light theme by default, six live plots picked automatically, PDF report export fixed, and test versions now arrive by themselves (checked every 30 minutes).",
-    "sha256":  "b7b28921b0e198a9793b0eaa5f5bd0b5b9c7d177b4e68ee8508032f1b1f52ff6"
+    "version":  "2.0.0-beta.3",
+    "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.3/TakumiMotionStudio_Setup.exe",
+    "notes":  "Reports: choose which devices (motor CAN, dyno, power analyzer) go into the PDF. Power analyzer: Connect keeps trying, Save data button, torque from Tq1, new Waveform (simulated) and Vector tabs. Asks to update at start-up when a new version is out.",
+    "sha256":  "32d393ad54e94b19b96ea130d7b223654d41165227a21a34cc6b03e33689a8dc"
 }
