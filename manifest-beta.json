@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.0-beta.3",
-    "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.3/TakumiMotionStudio_Setup.exe",
-    "notes":  "Reports: choose which devices (motor CAN, dyno, power analyzer) go into the PDF. Power analyzer: Connect keeps trying, Save data button, torque from Tq1, new Waveform (simulated) and Vector tabs. Asks to update at start-up when a new version is out.",
-    "sha256":  "32d393ad54e94b19b96ea130d7b223654d41165227a21a34cc6b03e33689a8dc"
+    "version":  "2.0.0-beta.4",
+    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.4/TakumiMotionStudio_Setup.exe",
+    "notes":  "Updates now come from Takumi\u0027s own release site (old one as backup). New: Install another version (last 3 releases / betas). Includes everything from beta 3.",
+    "sha256":  "ba542953360b48536678b363f154449d210eaec45019e5f1ace9214334962f0a"
 }
