@@ -1,6 +1,12 @@
 {
     "versions":  [
                      {
+                         "version":  "2.0.0-beta.4",
+                         "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.4/TakumiMotionStudio_Setup.exe",
+                         "notes":  "Updates now come from Takumi\u0027s own release site (old one as backup). New: Install another version (last 3 releases / betas). Includes everything from beta 3.",
+                         "sha256":  "ba542953360b48536678b363f154449d210eaec45019e5f1ace9214334962f0a"
+                     },
+                     {
                          "version":  "1.8.10",
                          "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v1.8.10/TakumiMotionStudio_Setup.exe",
                          "notes":  "Updates now come from Takumi\u0027s own release site (with the old one as backup). New: Install another version (go back to one of the last versions), and test (beta) versions for PCs that opt in.",
