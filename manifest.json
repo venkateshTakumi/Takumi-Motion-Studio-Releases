@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.10",
-    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v1.8.10/TakumiMotionStudio_Setup.exe",
-    "notes":  "Updates now come from Takumi\u0027s own release site (with the old one as backup). New: Install another version (go back to one of the last versions), and test (beta) versions for PCs that opt in.",
-    "sha256":  "89a0846f8a875fb1e413185f6dc44a4b7707d6642bc6003433e8ccbf782669fd"
+    "version": "1.8.10",
+    "url": "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v1.8.10/TakumiMotionStudio_Setup.exe",
+    "notes": "Updates now come from Takumi's own release site (with the old one as backup). New: Install another version (go back to one of the last versions), test (beta) versions for PCs that opt in, and the app asks to update when a new version is out.",
+    "sha256": "1b990d73d458007ea8343c540d053fd8e5ee74da1519dd657bcd2f8541e20791"
 }
