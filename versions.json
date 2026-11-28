@@ -1,136 +1,136 @@
 {
-    "versions":  [
-                     {
-                         "version":  "2.0.0-beta.4",
-                         "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.4/TakumiMotionStudio_Setup.exe",
-                         "notes":  "Updates now come from Takumi\u0027s own release site (old one as backup). New: Install another version (last 3 releases / betas). Includes everything from beta 3.",
-                         "sha256":  "ba542953360b48536678b363f154449d210eaec45019e5f1ace9214334962f0a"
-                     },
-                     {
-                         "version":  "1.8.10",
-                         "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v1.8.10/TakumiMotionStudio_Setup.exe",
-                         "notes":  "Updates now come from Takumi\u0027s own release site (with the old one as backup). New: Install another version (go back to one of the last versions), and test (beta) versions for PCs that opt in.",
-                         "sha256":  "89a0846f8a875fb1e413185f6dc44a4b7707d6642bc6003433e8ccbf782669fd"
-                     },
-                     {
-                         "notes":  "Reports: choose which devices (motor CAN, dyno, power analyzer) go into the PDF. Power analyzer: Connect keeps trying, Save data button, torque from Tq1, new Waveform (simulated) and Vector tabs. Asks to update at start-up when a new version is out.",
-                         "sha256":  "32d393ad54e94b19b96ea130d7b223654d41165227a21a34cc6b03e33689a8dc",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.3/TakumiMotionStudio_Setup.exe",
-                         "version":  "2.0.0-beta.3"
-                     },
-                     {
-                         "notes":  "First V2 test version for the office. Light theme by default, six live plots picked automatically, PDF report export fixed, and test versions now arrive by themselves (checked every 30 minutes).",
-                         "sha256":  "b7b28921b0e198a9793b0eaa5f5bd0b5b9c7d177b4e68ee8508032f1b1f52ff6",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.1/TakumiMotionStudio_Setup.exe",
-                         "version":  "2.0.0-beta.1"
-                     },
-                     {
-                         "notes":  "The maximum motor speed can now be raised above 6500 rpm in App Settings \u003e General \u003e Safety limits (up to 20000 rpm, after a confirmation). Speed gauges follow the setting. Dialogs and message boxes are no longer cut off, and the update window no longer turns black while the app restarts.",
-                         "sha256":  "12c29eaf1ce98d1b0072ee5a230c5b0dbd7d41527f441e7ad375135a05ea6550",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.9/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.9"
-                     },
-                     {
-                         "notes":  "Japanese: kanji icons are on whenever Japanese is chosen. Dyno Control fits on smaller laptop screens. The window repairs itself if parts of it go blank. Clearer wording when the CAN link is lost.",
-                         "sha256":  "6c0e3ef27ded389692a60e47b6b98c9cbd439d12f7a53c8413bc59159ba85d2f",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.8/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.8"
-                     },
-                     {
-                         "notes":  "Choose the CAN adapter in App Settings \u003e General \u003e CAN Adapter: PEAK PCAN (default), Vector, SYS TEC, TinyCAN, J2534 PassThru or all installed. Each needs its maker\u0027s driver. Automatic bus-off recovery for every adapter brand.",
-                         "sha256":  "fcc0d92f5a7d7b90574a7f82bc895583f1411fda69a8efe44780ef8bb292045e",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.7/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.7"
-                     },
-                     {
-                         "notes":  "Analysis: one Zoom / Pan / Cursor tool dropdown (Zoom by default) instead of separate buttons; zoom with the + / - keys, wheel, pinch or Fit. The range label no longer overlaps the slider.",
-                         "sha256":  "076dc71b47119924b5a1dbf746aaad18f4ad5e5864672332e9443057ef4d9f28",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.6/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.6"
-                     },
-                     {
-                         "notes":  "Reports never show fault byte/bit codes or decoded flag bits, and stay in the app\u0027s language (no Japanese DBC text in English reports). Fixes a run type showing as question marks in Japanese. Update checks see a new release immediately.",
-                         "sha256":  "57dd5b44a65a3926e817ff867eccd27196630d8ca7a7e323912e1e660254636d",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.5/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.5"
-                     },
-                     {
-                         "notes":  "Save a PDF test report and the CAN trace after a script, in a folder named by device serial. Analysis: trace playback (0.1x-20x), Zoom / Pan / Cursor tools, touchpad pinch and swipe. Fixes the screen going partly blank after Reset on some laptops. Sharper icons on large and HDMI screens. Shorter update message.",
-                         "sha256":  "3f29e43d426006a7ed0b396077939bf1a021fec753464c2ce036d25e100b0f95",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.4/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.4"
-                     },
-                     {
-                         "notes":  "Dyno Load assist: extra torque and pull-back set per torque range (tick Advanced); Load Control on one line, Enter in Torque presses Load; Telemetry shows commanded and required torque; warning when a dyno temperature goes above 55 degrees; lowering the torque steps down faster; scripts check torque, speed and delay limits before and during a run, keep unsaved rows and reload at start; Maximum torque setting; full Japanese; wider Analysis range slider; reports say Generated by TMS Edge AI; Home tabs and connection settings fit small laptop screens; screen-blank and status-bar fixes; fixes.",
-                         "sha256":  "f46cc33a1788476f17ab66497509d7dcb71867c88b3c7fcb6c0133b830ed0ccb",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.3/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.3"
-                     },
-                     {
-                         "notes":  "Dyno Load assist (boosted setpoint, learns this dyno, used by scripts) and Load button; dyno temperatures read again; dyno/CAN link loss stops the motor; Analysis range slider, 3D plot, drag-to-merge, value tooltip; Clear clears everything; RX/TX Stop logging; faster DBC loader; remembers ports and folders; update download retries with progress; one app instance; fixes.\n\nInstalls over any earlier version; use Check for Updates in the app, or run this installer.\n\nSHA-256: 76b94ab28ac520669305d3c9e00a8f50bfd144d667072892339e0bcf42840991",
-                         "sha256":  "76b94ab28ac520669305d3c9e00a8f50bfd144d667072892339e0bcf42840991",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.2/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.2"
-                     },
-                     {
-                         "notes":  "Fixes: false Motor Not Responding warning on reverse speed; asks to install the PCAN driver when it is missing; simulated plots in Developer mode only; blank-window redraw on some laptops.\n\nInstalls over any earlier version; use Check for Updates in the app, or run this installer.\n\nSHA-256: 8ea92c169cbc96997574f6efec82b968c26999ea6a48c89a3bfedda0f74596a7",
-                         "sha256":  "8ea92c169cbc96997574f6efec82b968c26999ea6a48c89a3bfedda0f74596a7",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.1/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.1"
-                     },
-                     {
-                         "notes":  "Takumi Motion Studio 1.8.0. Installs over any earlier version; use Help \u003e Check for Updates in the app, or run this installer.\n\nSHA-256: 3d6e233ecb8bb8732207956a69f36919a825bf9dee2d33e49587c9de72425576",
-                         "sha256":  "3d6e233ecb8bb8732207956a69f36919a825bf9dee2d33e49587c9de72425576",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.8.0"
-                     },
-                     {
-                         "notes":  "Trace import: the decoding progress box no longer stays on screen behind the result. No emoji or font symbols anywhere: the status line, fault indicator, notifications, buttons, PDF report and setup wizard use icons drawn by the app. Also includes everything from 1.6.0: RX/TX history saved on disk, live chart reordering and DBC fixes.",
-                         "sha256":  "210422e3ec3ea813bd66dbfb1c5d2a35ebc72e0ba2d56e39adc766b23d091580",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.7.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.7.0"
-                     },
-                     {
-                         "notes":  "CAN/Connection tab icon redesigns, Japanese localization refresh, new Safety Limits (max motor speed) setting, Demo drive restricted to Developer mode, DBC Manager UI cleanup.",
-                         "sha256":  "100c731848bd192df82ccee82c98d2bb214b6e5d9de138fe5e492e92666b462f",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.5.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.5.0"
-                     },
-                     {
-                         "notes":  "Demo mode (simulated drive) and pass/fail limits in PDF reports, new Home tabs layout, UI/UX overhaul with toasts and status chips, 6x faster live charts, bus-off auto-recovery, crash and theme-switch fixes, expanded Japanese translations.",
-                         "sha256":  "08cc3766307a435160f3e4587bf923777123f70620082f206c37ec04b79c8f5c",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.4.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.4.0"
-                     },
-                     {
-                         "notes":  "CAN receive worker overhaul, fault code updates, Japanese localization refresh, UI improvements.",
-                         "sha256":  "e5a4151be5f4ad2391034ce1649d44f43758d1af5b375dae42ea757d02d7d3e6",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.3.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.3.0"
-                     },
-                     {
-                         "notes":  "Analysis UX improvements, torque safety, Japanese localization, offline license system, crash-handling fixes.",
-                         "sha256":  "2a61893249b8802c7c43c626b8321ad565a4123fa40f903795b45c0d2ea913da",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.2.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.2.0"
-                     },
-                     {
-                         "notes":  "Responsive layout for the main window and live charts, new high-performance Qwt-based plotting, improved CAN/Dyno connection status handling and port auto-detection, and gauge/splitter polish.",
-                         "sha256":  "4bd8fbfa877e39f3992224d0260433e3024dc93c793a7773493966db8716dc13",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.1.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.1.0"
-                     },
-                     {
-                         "notes":  "Bug fixes and stability improvements.",
-                         "sha256":  "c33385444c60651f3e6e05f29114e3587684a31f27b443bd10a0579a7969c9f9",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.0.1/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.0.1"
-                     },
-                     {
-                         "notes":  "",
-                         "sha256":  "669d864f5d3d4f37b778101e2ba8b1099104e8dab7736d9df47acbaf5f01ff64",
-                         "url":  "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.0.0/TakumiMotionStudio_Setup.exe",
-                         "version":  "1.0.0"
-                     }
-                 ]
+  "versions": [
+    {
+      "version": "2.0.0-beta.4",
+      "url": "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.4/TakumiMotionStudio_Setup.exe",
+      "notes": "Updates now come from Takumi's own release site (old one as backup). New: Install another version (last 3 releases / betas). Includes everything from beta 3.",
+      "sha256": "ba542953360b48536678b363f154449d210eaec45019e5f1ace9214334962f0a"
+    },
+    {
+      "version": "1.8.10",
+      "url": "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v1.8.10/TakumiMotionStudio_Setup.exe",
+      "notes": "Updates now come from Takumi's own release site (with the old one as backup). New: Install another version (go back to one of the last versions), test (beta) versions for PCs that opt in, and the app asks to update when a new version is out.",
+      "sha256": "1b990d73d458007ea8343c540d053fd8e5ee74da1519dd657bcd2f8541e20791"
+    },
+    {
+      "notes": "Reports: choose which devices (motor CAN, dyno, power analyzer) go into the PDF. Power analyzer: Connect keeps trying, Save data button, torque from Tq1, new Waveform (simulated) and Vector tabs. Asks to update at start-up when a new version is out.",
+      "sha256": "32d393ad54e94b19b96ea130d7b223654d41165227a21a34cc6b03e33689a8dc",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.3/TakumiMotionStudio_Setup.exe",
+      "version": "2.0.0-beta.3"
+    },
+    {
+      "notes": "First V2 test version for the office. Light theme by default, six live plots picked automatically, PDF report export fixed, and test versions now arrive by themselves (checked every 30 minutes).",
+      "sha256": "b7b28921b0e198a9793b0eaa5f5bd0b5b9c7d177b4e68ee8508032f1b1f52ff6",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.1/TakumiMotionStudio_Setup.exe",
+      "version": "2.0.0-beta.1"
+    },
+    {
+      "notes": "The maximum motor speed can now be raised above 6500 rpm in App Settings > General > Safety limits (up to 20000 rpm, after a confirmation). Speed gauges follow the setting. Dialogs and message boxes are no longer cut off, and the update window no longer turns black while the app restarts.",
+      "sha256": "12c29eaf1ce98d1b0072ee5a230c5b0dbd7d41527f441e7ad375135a05ea6550",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.9/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.9"
+    },
+    {
+      "notes": "Japanese: kanji icons are on whenever Japanese is chosen. Dyno Control fits on smaller laptop screens. The window repairs itself if parts of it go blank. Clearer wording when the CAN link is lost.",
+      "sha256": "6c0e3ef27ded389692a60e47b6b98c9cbd439d12f7a53c8413bc59159ba85d2f",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.8/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.8"
+    },
+    {
+      "notes": "Choose the CAN adapter in App Settings > General > CAN Adapter: PEAK PCAN (default), Vector, SYS TEC, TinyCAN, J2534 PassThru or all installed. Each needs its maker's driver. Automatic bus-off recovery for every adapter brand.",
+      "sha256": "fcc0d92f5a7d7b90574a7f82bc895583f1411fda69a8efe44780ef8bb292045e",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.7/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.7"
+    },
+    {
+      "notes": "Analysis: one Zoom / Pan / Cursor tool dropdown (Zoom by default) instead of separate buttons; zoom with the + / - keys, wheel, pinch or Fit. The range label no longer overlaps the slider.",
+      "sha256": "076dc71b47119924b5a1dbf746aaad18f4ad5e5864672332e9443057ef4d9f28",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.6/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.6"
+    },
+    {
+      "notes": "Reports never show fault byte/bit codes or decoded flag bits, and stay in the app's language (no Japanese DBC text in English reports). Fixes a run type showing as question marks in Japanese. Update checks see a new release immediately.",
+      "sha256": "57dd5b44a65a3926e817ff867eccd27196630d8ca7a7e323912e1e660254636d",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.5/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.5"
+    },
+    {
+      "notes": "Save a PDF test report and the CAN trace after a script, in a folder named by device serial. Analysis: trace playback (0.1x-20x), Zoom / Pan / Cursor tools, touchpad pinch and swipe. Fixes the screen going partly blank after Reset on some laptops. Sharper icons on large and HDMI screens. Shorter update message.",
+      "sha256": "3f29e43d426006a7ed0b396077939bf1a021fec753464c2ce036d25e100b0f95",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.4/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.4"
+    },
+    {
+      "notes": "Dyno Load assist: extra torque and pull-back set per torque range (tick Advanced); Load Control on one line, Enter in Torque presses Load; Telemetry shows commanded and required torque; warning when a dyno temperature goes above 55 degrees; lowering the torque steps down faster; scripts check torque, speed and delay limits before and during a run, keep unsaved rows and reload at start; Maximum torque setting; full Japanese; wider Analysis range slider; reports say Generated by TMS Edge AI; Home tabs and connection settings fit small laptop screens; screen-blank and status-bar fixes; fixes.",
+      "sha256": "f46cc33a1788476f17ab66497509d7dcb71867c88b3c7fcb6c0133b830ed0ccb",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.3/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.3"
+    },
+    {
+      "notes": "Dyno Load assist (boosted setpoint, learns this dyno, used by scripts) and Load button; dyno temperatures read again; dyno/CAN link loss stops the motor; Analysis range slider, 3D plot, drag-to-merge, value tooltip; Clear clears everything; RX/TX Stop logging; faster DBC loader; remembers ports and folders; update download retries with progress; one app instance; fixes.\n\nInstalls over any earlier version; use Check for Updates in the app, or run this installer.\n\nSHA-256: 76b94ab28ac520669305d3c9e00a8f50bfd144d667072892339e0bcf42840991",
+      "sha256": "76b94ab28ac520669305d3c9e00a8f50bfd144d667072892339e0bcf42840991",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.2/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.2"
+    },
+    {
+      "notes": "Fixes: false Motor Not Responding warning on reverse speed; asks to install the PCAN driver when it is missing; simulated plots in Developer mode only; blank-window redraw on some laptops.\n\nInstalls over any earlier version; use Check for Updates in the app, or run this installer.\n\nSHA-256: 8ea92c169cbc96997574f6efec82b968c26999ea6a48c89a3bfedda0f74596a7",
+      "sha256": "8ea92c169cbc96997574f6efec82b968c26999ea6a48c89a3bfedda0f74596a7",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.1/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.1"
+    },
+    {
+      "notes": "Takumi Motion Studio 1.8.0. Installs over any earlier version; use Help > Check for Updates in the app, or run this installer.\n\nSHA-256: 3d6e233ecb8bb8732207956a69f36919a825bf9dee2d33e49587c9de72425576",
+      "sha256": "3d6e233ecb8bb8732207956a69f36919a825bf9dee2d33e49587c9de72425576",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.8.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.8.0"
+    },
+    {
+      "notes": "Trace import: the decoding progress box no longer stays on screen behind the result. No emoji or font symbols anywhere: the status line, fault indicator, notifications, buttons, PDF report and setup wizard use icons drawn by the app. Also includes everything from 1.6.0: RX/TX history saved on disk, live chart reordering and DBC fixes.",
+      "sha256": "210422e3ec3ea813bd66dbfb1c5d2a35ebc72e0ba2d56e39adc766b23d091580",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.7.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.7.0"
+    },
+    {
+      "notes": "CAN/Connection tab icon redesigns, Japanese localization refresh, new Safety Limits (max motor speed) setting, Demo drive restricted to Developer mode, DBC Manager UI cleanup.",
+      "sha256": "100c731848bd192df82ccee82c98d2bb214b6e5d9de138fe5e492e92666b462f",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.5.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.5.0"
+    },
+    {
+      "notes": "Demo mode (simulated drive) and pass/fail limits in PDF reports, new Home tabs layout, UI/UX overhaul with toasts and status chips, 6x faster live charts, bus-off auto-recovery, crash and theme-switch fixes, expanded Japanese translations.",
+      "sha256": "08cc3766307a435160f3e4587bf923777123f70620082f206c37ec04b79c8f5c",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.4.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.4.0"
+    },
+    {
+      "notes": "CAN receive worker overhaul, fault code updates, Japanese localization refresh, UI improvements.",
+      "sha256": "e5a4151be5f4ad2391034ce1649d44f43758d1af5b375dae42ea757d02d7d3e6",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.3.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.3.0"
+    },
+    {
+      "notes": "Analysis UX improvements, torque safety, Japanese localization, offline license system, crash-handling fixes.",
+      "sha256": "2a61893249b8802c7c43c626b8321ad565a4123fa40f903795b45c0d2ea913da",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.2.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.2.0"
+    },
+    {
+      "notes": "Responsive layout for the main window and live charts, new high-performance Qwt-based plotting, improved CAN/Dyno connection status handling and port auto-detection, and gauge/splitter polish.",
+      "sha256": "4bd8fbfa877e39f3992224d0260433e3024dc93c793a7773493966db8716dc13",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.1.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.1.0"
+    },
+    {
+      "notes": "Bug fixes and stability improvements.",
+      "sha256": "c33385444c60651f3e6e05f29114e3587684a31f27b443bd10a0579a7969c9f9",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.0.1/TakumiMotionStudio_Setup.exe",
+      "version": "1.0.1"
+    },
+    {
+      "notes": "",
+      "sha256": "669d864f5d3d4f37b778101e2ba8b1099104e8dab7736d9df47acbaf5f01ff64",
+      "url": "https://github.com/venkateshTakumi/Takumi-Motion-Studio-Releases/releases/download/v1.0.0/TakumiMotionStudio_Setup.exe",
+      "version": "1.0.0"
+    }
+  ]
 }
