@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.0-beta.5",
-    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.5/TakumiMotionStudio_Setup.exe",
-    "notes":  "Power Analyzer: shows all six channels, flexible wiring (2-wattmeter frees a channel for DC), and a new Back-to-back mode that measures two inverters and motors at once - full motor, inverter and total efficiency for each. Product page on start-up. Plus fixes since beta 4.",
-    "sha256":  "c001fe5226ac5565cc9ac25636d59aab013f4f38fb036de4653cd835e2f5e06b"
+    "version":  "2.0.0-beta.6",
+    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.6/TakumiMotionStudio_Setup.exe",
+    "notes":  "Product page now shows on start-up in the installed build (pick your MCU/VCU/TCU product). Power Analyzer: all six channels, flexible wiring (2-wattmeter frees a channel for DC), and Back-to-back mode measuring two inverters and motors at once - full motor, inverter and total efficiency each. Plus fixes since beta 4.",
+    "sha256":  "c62ee0db54a24316e8cfa994243c1fecb75c81b33edb4e59a98a259d4449b281"
 }
