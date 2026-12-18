@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.0-beta.4",
-    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.4/TakumiMotionStudio_Setup.exe",
-    "notes":  "Updates now come from Takumi\u0027s own release site (old one as backup). New: Install another version (last 3 releases / betas). Includes everything from beta 3.",
-    "sha256":  "ba542953360b48536678b363f154449d210eaec45019e5f1ace9214334962f0a"
+    "version":  "2.0.0-beta.5",
+    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.5/TakumiMotionStudio_Setup.exe",
+    "notes":  "Power Analyzer: shows all six channels, flexible wiring (2-wattmeter frees a channel for DC), and a new Back-to-back mode that measures two inverters and motors at once - full motor, inverter and total efficiency for each. Product page on start-up. Plus fixes since beta 4.",
+    "sha256":  "c001fe5226ac5565cc9ac25636d59aab013f4f38fb036de4653cd835e2f5e06b"
 }
