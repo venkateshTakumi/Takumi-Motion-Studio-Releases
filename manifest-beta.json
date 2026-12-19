@@ -1,6 +1,6 @@
 {
-    "version":  "2.0.0-beta.6",
-    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.6/TakumiMotionStudio_Setup.exe",
-    "notes":  "Product page now shows on start-up in the installed build (pick your MCU/VCU/TCU product). Power Analyzer: all six channels, flexible wiring (2-wattmeter frees a channel for DC), and Back-to-back mode measuring two inverters and motors at once - full motor, inverter and total efficiency each. Plus fixes since beta 4.",
-    "sha256":  "c62ee0db54a24316e8cfa994243c1fecb75c81b33edb4e59a98a259d4449b281"
+    "version":  "2.0.0-beta.7",
+    "url":  "https://github.com/takumiadmin/Takumi-Motion-Studio-Releases/releases/download/v2.0.0-beta.7/TakumiMotionStudio_Setup.exe",
+    "notes":  "Regen Dyno: the 0x020/0x021 command and reference frames now stream continuously (always on while connected) so the dyno never trips its CAN-timeout; Run takes Standby first (FW2.38 handshake); live telemetry on the dyno gauges; and an on-pane \u00270x020/0x021 live\u0027 indicator. Shared-bus safety: a fault on the drive or the dyno gradually stops the other, and Reset and Emergency Stop both act on the drive and the dyno together. Combined dyno DBC bundled.",
+    "sha256":  "eda38293ec9829f937ad36feed6d591df6b094f987a9b4d3ee2aed0fca5c0ccb"
 }
