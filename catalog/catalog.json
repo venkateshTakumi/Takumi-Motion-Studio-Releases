@@ -1,19 +1,4 @@
 {
-  "revision": 1,
-  "products": [
-    {
-      "id": "mcu_demo_gen3",
-      "family": "mcu",
-      "name": "EV-PCU Gen 3 (DEMO)",
-      "subtitle": "Network publish test",
-      "badge": "New",
-      "comingSoon": true,
-      "description": "End-to-end test: published to Takumi-Motion-Studio-Releases and fetched by the app over the network, image included. Will be removed.",
-      "applications": ["Pipeline test"],
-      "features": ["Published to both repos", "Image downloaded over network", "Ed25519 signed"],
-      "specs": [["Status", "Demo only"], ["Revision", "1"]],
-      "action": { "label": "Contact sales", "url": "https://takumi.co.in" },
-      "image": "gen3_demo.jpg"
-    }
-  ]
+  "revision": 2,
+  "products": []
 }
